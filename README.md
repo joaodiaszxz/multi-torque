@@ -1,6 +1,6 @@
-# MULTI TORQUE — site institucional
+# TORQACESS — site institucional do MULTI TORQUE
 
-Site em PHP com CSS e JavaScript, formulário de interesse e persistência em MySQL/MariaDB. O produto apresentado é um protótipo em desenvolvimento; o site não declara testes, certificações ou capacidades ainda não verificadas.
+Site da TORQACESS em PHP com CSS e JavaScript, formulário de interesse e persistência em MySQL/MariaDB. O MULTI TORQUE é um protótipo em desenvolvimento; o site não declara testes, certificações ou capacidades ainda não verificadas.
 
 ## Executar com XAMPP
 

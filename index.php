@@ -105,7 +105,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
             header('Location: ' . strtok($_SERVER['REQUEST_URI'], '?') . '#contato');
             exit;
         } catch (PDOException $exception) {
-            error_log('MULTI TORQUE form submission failed: ' . $exception->getMessage());
+            error_log('TORQACESS form submission failed: ' . $exception->getMessage());
             $notice = 'Não foi possível registrar sua solicitação agora. Tente novamente mais tarde.';
             $noticeType = 'error';
         }
@@ -126,8 +126,8 @@ function e(string $value): string
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="theme-color" content="#111315">
-    <meta name="description" content="Conheça o MULTI TORQUE: um protótipo em desenvolvimento para ampliar o acesso a fixadores em espaços reduzidos na manutenção industrial e mineral.">
-    <title>MULTI TORQUE — Acesso mecânico em novos ângulos</title>
+    <meta name="description" content="A TORQACESS apresenta o MULTI TORQUE, protótipo em desenvolvimento para ampliar o acesso a fixadores em espaços reduzidos na manutenção industrial e mineral.">
+    <title>TORQACESS — MULTI TORQUE | Acesso mecânico</title>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700;800&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -136,11 +136,11 @@ function e(string $value): string
 </head>
 <body>
     <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
-    <header class="site-header" id="topo">
+    <header class="site-header">
         <div class="container nav-wrap">
-            <a class="brand" href="#topo" aria-label="MULTI TORQUE, início">
+            <a class="brand" href="#topo" aria-label="TORQACESS, início">
                 <span class="brand-mark" aria-hidden="true"><span></span><span></span><span></span></span>
-                <span class="brand-name">MULTI<span>TORQUE</span><small>SISTEMA ARTICULADO DE ACESSO MECÂNICO</small></span>
+                <span class="brand-name">TORQ<span>ACESS</span><small>ENGENHARIA INDUSTRIAL</small></span>
             </a>
             <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-nav" aria-label="Abrir menu">
                 <span></span><span></span>
@@ -156,7 +156,7 @@ function e(string $value): string
     </header>
 
     <main id="conteudo">
-        <section class="hero">
+        <section class="hero" id="topo">
             <div class="hero-image" role="img" aria-label="Ambiente industrial com estrutura metálica e equipamentos de manutenção"></div>
             <div class="hero-shade"></div>
             <div class="container hero-content">
@@ -399,14 +399,14 @@ function e(string $value): string
 
     <footer class="site-footer">
         <div class="container footer-main">
-            <a class="brand footer-brand" href="#topo" aria-label="MULTI TORQUE, voltar ao topo">
+            <a class="brand footer-brand" href="#topo" aria-label="TORQACESS, voltar ao topo">
                 <span class="brand-mark" aria-hidden="true"><span></span><span></span><span></span></span>
-                <span class="brand-name">MULTI<span>TORQUE</span><small>SISTEMA ARTICULADO DE ACESSO MECÂNICO</small></span>
+                <span class="brand-name">TORQ<span>ACESS</span><small>ENGENHARIA INDUSTRIAL</small></span>
             </a>
             <p>Engenharia começa com a pergunta certa.<br><span>O projeto está em desenvolvimento.</span></p>
             <a class="back-top" href="#topo">VOLTAR AO TOPO <span aria-hidden="true">↑</span></a>
         </div>
-        <div class="container footer-bottom"><span>© <?= date('Y') ?> MULTI TORQUE — CONCEITO EM DESENVOLVIMENTO</span><span>ACESSO MECÂNICO. NOVAS POSSIBILIDADES.</span></div>
+        <div class="container footer-bottom"><span>© <?= date('Y') ?> TORQACESS — PROJETO MULTI TORQUE EM DESENVOLVIMENTO</span><span>ACESSO MECÂNICO. NOVAS POSSIBILIDADES.</span></div>
     </footer>
 </body>
 </html>
